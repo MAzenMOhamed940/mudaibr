@@ -1,0 +1,290 @@
+@media screen and (min-width: 1400px) {
+  .container {
+    max-width: 1320px;
+  }
+}
+
+@media screen and (max-width: 1399px) {
+   .container {
+    width: 100%;
+    margin-right: 6%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 0.4fr 0.1fr 0.1fr 1fr 0.4fr 0.8fr;
+    gap: 1.5rem;
+    grid-template-areas:
+      "header header header"
+      "balance income outcome"
+      "activites comparison comparison"
+      "last-transactions last-transactions last-transactions"
+      "bills bills summary"
+      "budget budget payment-methods";
+  }
+  .header {
+    grid-area: header;
+  }
+  .balance {
+    grid-area: balance;
+  }
+  .income {
+    grid-area: income;
+  }
+  .outcome {
+    grid-area: outcome;
+  }
+  .activites {
+    grid-area: activites;
+  }
+  .comparison {
+    grid-area: comparison;
+  }
+  .last-transactions {
+    grid-area: last-transactions;
+  }
+  .bills {
+    grid-area: bills;
+  }
+  .summary {
+    grid-area: summary;
+  }
+  .budget {
+    grid-area: budget;
+  }
+  .payment-methods {
+    grid-area: payment-methods;
+  }
+
+  .sidebar {
+    width: fit-content;
+    padding-inline: 0;
+    margin-inline: auto;
+    overflow-y: hidden;
+  }
+  .sidebar .quick-heading {
+    display: none;
+  }
+  .sidebar .sidebar-heading .icon-bg {
+    margin-inline: auto;
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    border-radius: 10px;
+  }
+  .sidebar .sidebar-heading .heading-text {
+    display: none;
+  }
+  .sidebar .side-nav ul li i {
+    margin-left: 0;
+  }
+  .sidebar .side-nav ul li {
+    width: fit-content;
+    margin-inline: auto;
+  }
+
+  .sidebar .quick-actions ul li p {
+    display: none;
+  }
+  .sidebar .quick-heading {
+    display: none;
+  }
+  .sidebar .side-nav ul li span {
+    display: none;
+  }
+
+  .sidebar ul li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .sidebar ul li {
+    justify-content: center;
+  }
+
+  .sidebar ul li i {
+    margin: 0;
+  }
+}
+
+@media screen and (max-width: 1199px) {
+ 
+}
+
+@media screen and (max-width: 991px) {
+  .card .number {
+    font-size: 20px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+    .sidebar {
+    display: none;
+  }
+  .container {
+    margin-right: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 0.13fr 0.1fr 0.1fr 0.1fr 0.1fr 0.8fr 0.5fr 0.8fr 0.4fr 0.4fr 0.8fr;
+    gap: 1.5rem;
+    grid-auto-flow: row;
+    grid-template-areas:
+      "header"
+      "balance"
+      "income"
+      "outcome"
+      "activites"
+      "last-transactions"
+      "bills"
+      "budget"
+      "comparison"
+      "summary"
+      "payment-methods";
+  }
+
+  .header {
+    grid-area: header;
+  }
+  
+  .header .left-header .account .name span{
+    display: none;
+  }
+
+  .payment-methods {
+    grid-area: payment-methods;
+  }
+
+  .summary {
+    grid-area: summary;
+  }
+
+  .comparison {
+    grid-area: comparison;
+  }
+
+  .budget {
+    grid-area: budget;
+  }
+
+  .bills {
+    grid-area: bills;
+  }
+
+  .last-transactions {
+    grid-area: last-transactions;
+  }
+
+  .activites {
+    grid-area: activites;
+  }
+
+  .balance {
+    grid-area: balance;
+    margin-top: 15px;
+  }
+
+  .income {
+    grid-area: income;
+    margin-top: 0;
+  }
+  
+  .outcome {
+    grid-area: outcome;
+    margin-top: 0;
+  }
+  .card .number {
+    font-size: 32px;
+  }
+  
+
+}
+
+@media screen and (max-width: 630px) {
+  .container {
+    width: 100%;
+    padding-inline: 10px;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 0.13fr 0.1fr 0.1fr 0.1fr 0.1fr 0.8fr 0.1fr 0.1fr 0.1fr 0.1fr 0.1fr;
+    gap: 1.5rem;
+    grid-auto-flow: row;
+    grid-template-areas:
+      "header"
+      "balance"
+      "income"
+      "outcome"
+      "activites"
+      "last-transactions"
+      "bills"
+      "budget"
+      "comparison"
+      "summary"
+      "payment-methods";
+  }
+    .header {
+    grid-area: header;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .header .left-header .account .name{
+    display: none;
+  }
+
+  .header .right-header{
+    flex-direction: column;
+  align-items: flex-start;
+    width: 100%;
+  }
+.header .right-header .online{
+  width: 100%;
+}
+
+.header .left-header{
+  justify-content: space-between;
+  width: 100%;
+}
+
+
+  .payment-methods {
+    grid-area: payment-methods;
+  }
+
+  .summary {
+    grid-area: summary;
+  }
+
+  .comparison {
+    grid-area: comparison;
+  }
+
+  .budget {
+    grid-area: budget;
+  }
+
+  .bills {
+    grid-area: bills;
+  }
+
+  .last-transactions {
+    grid-area: last-transactions;
+  }
+
+  .activites {
+    grid-area: activites;
+  }
+
+  .balance {
+    grid-area: balance;
+    margin-top: 15px;
+  }
+
+  .income {
+    grid-area: income;
+    margin-top: 0;
+  }
+
+  .outcome {
+    grid-area: outcome;
+    margin-top: 0;
+  }
+}
