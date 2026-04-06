@@ -1357,6 +1357,9 @@ a {
 
 /*****^ End summary styles *****/
 
+/*****& payments-methods styles *****/ 
+
+
 .payments-methods {
   grid-area: payment-methods;
   border: 1px #e2e2e3 solid;
@@ -1578,3 +1581,4 @@ a {
 .flip-card-back {
   transform: rotateY(180deg);
 }
+ /****& End payments-methods styles *****/
